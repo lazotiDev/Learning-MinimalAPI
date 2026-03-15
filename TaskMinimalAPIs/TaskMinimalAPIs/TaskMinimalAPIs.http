@@ -1,0 +1,6 @@
+@TaskMinimalAPIs_HostAddress = http://localhost:5163
+
+GET {{TaskMinimalAPIs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\endpoints\\tasksendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\endpoints\\tasksendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\data\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\data\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\extensions\\servicecollectionsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\extensions\\servicecollectionsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|c:\\users\\renan\\documents\\minimalapis\\tasksminimalapiswdapper\\tasksminimalapiswdapper\\data\\taskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB3DB3C-5997-4917-B43B-E9CCD79AFBA3}|TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper.csproj|solutionrelative:tasksminimalapiswdapper\\data\\taskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T23:23:05.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\appsettings.Development.json",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T23:23:01.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Endpoints\\TasksEndpoints.cs",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\Endpoints\\TasksEndpoints.cs",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Endpoints\\TasksEndpoints.cs",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\Endpoints\\TasksEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T23:10:18.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Program.cs",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\Program.cs",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Program.cs",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T22:46:33.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceCollectionsExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Extensions\\ServiceCollectionsExtensions.cs",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\Extensions\\ServiceCollectionsExtensions.cs",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Extensions\\ServiceCollectionsExtensions.cs",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\Extensions\\ServiceCollectionsExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T22:37:40.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskContext.cs",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Data\\TaskContext.cs",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\Data\\TaskContext.cs",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Data\\TaskContext.cs",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\Data\\TaskContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T22:35:04.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoTask.cs",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Data\\TodoTask.cs",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\Data\\TodoTask.cs",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\Data\\TodoTask.cs",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\Data\\TodoTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T22:31:25.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\appsettings.json",
+              "RelativeDocumentMoniker": "TasksMinimalAPIswDapper\\appsettings.json",
+              "ToolTip": "C:\\Users\\Renan\\Documents\\MinimalAPIs\\TasksMinimalAPIswDapper\\TasksMinimalAPIswDapper\\appsettings.json",
+              "RelativeToolTip": "TasksMinimalAPIswDapper\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T22:13:49.305Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
